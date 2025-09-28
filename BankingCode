@@ -1,0 +1,25 @@
+class Bank:
+  def __init__(self,AccountNumber,Balance,Holdername):
+    self.AccountNumber=AccountNumber
+    self.Balance= Balance
+    self.Holdername=Holdername
+  def to_display_balance(self):
+    print("Balance is:",self.Balance)
+  def Withdraw(self,amount):
+    if self.Balance <= amount:
+      print("insufficient balance")
+    else:
+      self.Balance = self.Balance - amount
+      print("Your current balance is:",self.Balance)
+  def Deposit(self, amount):
+    self.Balance = self.Balance + amount
+    print("Your current balance is:",self.Balance)
+
+S1=Bank("9786540",1000,"Bhakti Kharade")
+print(S1.AccountNumber)
+print(S1.Balance)
+print(S1.Holdername)
+
+S1.Withdraw(1200)
+S1.Deposit(500)
+S1.to_display_balance()
